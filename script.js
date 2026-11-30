@@ -6,7 +6,7 @@ window.onload = function () {
     arr.push(image);
   }
 
-  let final = new Date(2026, 0, 1, 0, 0); // Изменено на 2026 год
+  let final = new Date(2027, 0, 1, 0, 0); // Изменено на 2026 год
 
   function getRandomImage() {
     let index = Math.floor(Math.random() * 6);
